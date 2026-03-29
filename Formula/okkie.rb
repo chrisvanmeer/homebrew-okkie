@@ -4,7 +4,7 @@ class Okkie < Formula
   desc "Convert text into okkie language"
   homepage "https://github.com/chrisvanmeer/okkie"
   url "https://github.com/chrisvanmeer/okkie/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "7c04e3d5d8e5f258d88a743cb71c0d985b68dd6c9ed954f0b7c3907a16c8b63d"
+  sha256 "68598e329a4cc0b85a6b39bf84dfe571bc9ed1091273f8b4807ebf12e1d6e1bc"
   license "MIT"
 
   depends_on "python3"
